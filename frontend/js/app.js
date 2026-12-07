@@ -76,7 +76,7 @@ function homeView() {
     <small>${t(label)}</small><strong>${s[field] ? formatDate(s[field]) : t('selectDate')}</strong></span></button>`;
   return `<div class="hero"><div class="wrap">
       <div class="intro"><h1>${t('heroTitle')}</h1><p>${t('heroText')}</p></div>
-      <img src="images/header.svg" alt="">
+      <img src="images/header.jpg" alt="Cambodia intercity bus">
     </div></div>
     <div class="wrap">
     <section class="card search">
@@ -87,9 +87,9 @@ function homeView() {
     </section>
     <h2 class="section" id="routes">${t('popular')}</h2>
     <div class="routes">${POPULAR.map(([a, b, price]) => `<button class="card" data-act="popular" data-value="${a}_${b}">
-      <img src="images/${a === 'rk' ? 'nightbus' : 'daybus'}.svg" alt=""><span><b>${placeName(a)} → ${placeName(b)}</b><small>${t('fromPrice', { p: money(price) })}</small></span></button>`).join('')}</div>
+      <img src="images/${a === 'rk' ? 'nightbus' : 'daybus'}.jpg" alt=""><span><b>${placeName(a)} → ${placeName(b)}</b><small>${t('fromPrice', { p: money(price) })}</small></span></button>`).join('')}</div>
     <h2 class="section">${t('whatsNew')}</h2>
-    <div class="banner"><img src="images/banner.svg" alt=""><div><h3>${t('promoTitle')}</h3><p>${t('promoText')}</p></div></div>
+    <div class="banner"><img src="images/banner.jpg" alt="Bus station in Cambodia"><div><h3>${t('promoTitle')}</h3><p>${t('promoText')}</p></div></div>
     </div>`;
 }
 

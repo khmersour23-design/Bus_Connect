@@ -30,7 +30,7 @@ const LOCATIONS = [
 ];
 
 const makeBus = (km, en, type, seatKind, seatCount) =>
-  ({ name: { km, en }, type, seatKind, seatCount, image: `images/${type}.svg` });
+  ({ name: { km, en }, type, seatKind, seatCount, image: `images/${type}.jpg` });
 const BUSES = {
   van: makeBus('រថយន្តតូច', 'Mini Van', 'minivan', 'seater', 15),
   day: makeBus('ឡានក្រុងពេលថ្ងៃ', 'Day Bus', 'daybus', 'seater', 33),
